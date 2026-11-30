@@ -1,0 +1,165 @@
+/* Per-campaign looks. All within the Paradigm Life design system:
+   greens #58813d fill / #547b3a text / #73a950 accent, footer green #1e2f25,
+   surface-accent #f1f6ee, shell #fafafa, ink #231f20, Montserrat (Gotham substitute) + Open Sans. */
+
+/* ============ A. Year-end: dark green field, centered editorial, calendar motif ============ */
+.t-ya .lp{border:0}
+.ya-hero{background:#1e2f25;color:#dfe9da;padding:64px 32px 0;text-align:center;position:relative;overflow:hidden}
+.ya-hero .eyebrow{color:#a8d48a}
+.ya-hero h1{color:#fff;font-size:52px;line-height:1.08;max-width:820px;margin:10px auto 16px}
+.ya-hero .lede{color:#cfdcc9;font-size:19px;max-width:640px;margin:0 auto 26px}
+.ya-hero .cta{background:#fff;color:#1e2f25}.ya-hero .cta:hover{background:#eef5ea}
+.ya-hero .cta-note{color:#9fb59a}
+.ya-years{font:700 120px/1 Montserrat,sans-serif;letter-spacing:-4px;color:transparent;-webkit-text-stroke:1.5px rgba(168,212,138,.35);margin:36px 0 -22px;user-select:none;white-space:nowrap}
+.ya-years span{-webkit-text-stroke:0;color:#a8d48a;font-size:60px;vertical-align:middle;margin:0 18px;letter-spacing:0}
+.ya-cal{background:#fff;color:#231f20;border-radius:14px 14px 0 0;max-width:860px;margin:0 auto;padding:18px 22px 22px;text-align:left;position:relative;box-shadow:0 -10px 30px rgba(0,0,0,.18)}
+.ya-cal .hd{display:flex;justify-content:space-between;font:600 12px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#547b3a;margin-bottom:10px}
+.ya-days{display:grid;grid-template-columns:repeat(19,1fr);gap:4px}
+.ya-days i{font:600 11px/26px Montserrat,sans-serif;font-style:normal;text-align:center;border-radius:5px;background:#f1f6ee;color:#456f2c}
+.ya-days i.m{background:#58813d;color:#fff}.ya-days i.j{background:#eef0f2;color:#54565a}
+.ya-days i.lbl{background:none;color:#6e7a87;font-size:10px}
+.ya-rows{margin-top:8px}
+.ya-q{display:grid;grid-template-columns:120px 1fr 1fr;gap:28px;align-items:start;padding:30px 0;border-top:1px solid #e2e2e2}
+.ya-q:first-child{border-top:0}
+.ya-q .n{font:700 64px/1 Montserrat,sans-serif;color:#cedeab}
+.ya-q h3{font-size:24px;margin:4px 0 6px;color:#0d0d0d}.ya-q p{margin:0;font-size:16px}
+.ya-q textarea{width:100%;min-height:96px;border:0;border-bottom:2px solid #cedeab;border-radius:0;padding:8px 2px;font:16px "Open Sans",sans-serif;background:transparent;resize:vertical}
+.ya-q textarea:focus{outline:none;border-bottom-color:#58813d}
+.ya-why{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.ya-why h2{font-size:34px}
+.ya-why .item{border-left:3px solid #58813d;padding:2px 0 2px 18px;margin-bottom:22px}
+.ya-why .item h3{font-size:18px;margin:0 0 4px;color:#111}.ya-why .item p{margin:0;font-size:15px}
+.ya-close{background:#f1f6ee;text-align:center;padding:56px 32px}
+.ya-close h2{font-size:34px;color:#1e2f25}
+@media(max-width:760px){.ya-hero{padding:44px 20px 0}.ya-hero h1{font-size:34px}.ya-years{font-size:64px;letter-spacing:-2px}.ya-years span{font-size:32px;margin:0 8px}
+.ya-days{grid-template-columns:repeat(10,1fr)}.ya-q{grid-template-columns:1fr;gap:10px;padding:22px 0}.ya-q .n{font-size:44px}.ya-why{grid-template-columns:1fr;gap:12px}}
+
+/* ============ B. January: bright, fresh start, starting-line rail ============ */
+.t-jb .lp-top{border-bottom:0}
+.jb-hero{display:grid;grid-template-columns:1.1fr 1fr;min-height:520px}
+.jb-hero .txt{padding:64px 40px 56px;display:flex;flex-direction:column;justify-content:center}
+.jb-hero h1{font-size:48px;line-height:1.1;margin:10px 0 16px;color:#0d0d0d}
+.jb-hero .lede{font-size:19px;color:#515867;margin:0 0 26px}
+.jb-hero .vis{background:#f1f6ee;position:relative;display:flex;align-items:center;justify-content:center;padding:40px 24px;overflow:hidden}
+.jb-hero .vis::before{content:"";position:absolute;left:0;right:0;bottom:64px;height:2px;background:repeating-linear-gradient(90deg,#97c74d 0 14px,transparent 14px 24px)}
+.jb-hero .vis::after{content:"Start";position:absolute;left:24px;bottom:72px;font:700 12px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#547b3a}
+.jb-hero .wsr{z-index:1}
+.jb-rail{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:34px}
+.jb-rail::before{content:"";position:absolute;top:19px;left:12.5%;right:12.5%;height:3px;background:linear-gradient(90deg,#3a6b8c,#5b7c4f,#b87333,#c5a96a);border-radius:3px}
+.jb-step{text-align:center;padding:0 12px;position:relative}
+.jb-step .dot{width:40px;height:40px;border-radius:50%;margin:0 auto 14px;background:#fff;border:3px solid var(--c);color:#231f20;font:700 14px/34px Montserrat,sans-serif}
+.jb-step .wk{font:600 11.5px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6e7a87}
+.jb-step h3{font-size:20px;margin:4px 0 6px;color:#0d0d0d}.jb-step p{margin:0;font-size:14.5px}
+.jb-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid #e2e2e2;border-radius:12px;overflow:hidden;background:#fff}
+.jb-nums>div{padding:26px 24px;border-left:1px solid #e2e2e2}.jb-nums>div:first-child{border-left:0}
+.jb-nums b{display:block;font:700 40px/1 Montserrat,sans-serif;color:#97c74d;margin-bottom:12px}
+.jb-nums h3{font-size:17px;margin:0 0 6px;color:#111}.jb-nums p{margin:0;font-size:15px}
+.jb-chk{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.jb-chk div{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #e2e2e2;border-radius:10px;padding:14px 16px;font-size:15px}
+.jb-chk div::before{content:"✓";color:#547b3a;font-weight:700}
+.jb-close{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:#fff;border-top:4px solid #97c74d;padding:40px 32px}
+.jb-close h2{font-size:30px;margin:0}.jb-close p{margin:4px 0 0}
+@media(max-width:860px){.jb-hero{grid-template-columns:1fr}.jb-hero .txt{padding:40px 22px}.jb-hero h1{font-size:34px}
+.jb-rail{grid-template-columns:1fr 1fr;gap:26px 0}.jb-rail::before{display:none}.jb-nums,.jb-chk{grid-template-columns:1fr}.jb-nums>div{border-left:0;border-top:1px solid #e2e2e2}.jb-nums>div:first-child{border-top:0}}
+
+/* ============ C. Family Bank: heritage guide-book ============ */
+.t-fb .lp{border:0}
+.fb-hero{display:grid;grid-template-columns:1fr 1fr;background:#1e2f25;color:#dfe9da}
+.fb-hero .txt{padding:60px 40px}
+.fb-hero .eyebrow{color:#cedeab}
+.fb-hero h1{color:#fff;font-size:46px;line-height:1.1;margin:10px 0 16px}
+.fb-hero .lede{color:#cfdcc9;font-size:18px}
+.fb-hero .seen li{color:#e6efe2}.fb-hero .seen li::before{background:#cedeab}
+.fb-right{background:linear-gradient(160deg,#2c4a33,#1e2f25);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:44px 28px;gap:-20px;position:relative}
+.book{width:250px;height:330px;background:#f7f5ef;border-radius:4px 10px 10px 4px;box-shadow:inset 14px 0 0 #e7e3d8,inset 16px 0 0 #d8d3c4,18px 22px 40px rgba(0,0,0,.35);padding:30px 26px 22px 40px;color:#1e2f25;display:flex;flex-direction:column;transform:rotate(-3deg);margin-bottom:-60px;z-index:1}
+.book .kick{font:600 10px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#547b3a}
+.book .ttl{font:700 24px/1.15 Montserrat,sans-serif;margin:14px 0 10px}
+.book .rule{width:40px;height:3px;background:#58813d;margin:6px 0 12px}
+.book .sub2{font-size:12.5px;color:#515867}
+.book .ft{margin-top:auto}.book .ft img{height:12px;width:auto}
+.fb-right .fform{position:relative;z-index:2;width:100%;max-width:380px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.25);border:0}
+.fb-toc{max-width:760px;margin:0 auto}
+.fb-toc h2{text-align:center;font-size:32px}
+.fb-toc ol{list-style:none;padding:0;margin:26px 0 0;counter-reset:c}
+.fb-toc li{counter-increment:c;display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid #e2e2e2;font:500 17px Montserrat,sans-serif;color:#231f20}
+.fb-toc li::before{content:"Chapter " counter(c);font:600 11px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#547b3a;min-width:84px}
+.fb-who{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:center}
+.fb-who img{width:100%;border-radius:12px;display:block;filter:grayscale(1)}
+.fb-who .rows>div{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 0;border-top:1px solid #e2e2e2}
+.fb-who .rows>div:first-child{border-top:0}
+.fb-who .rows i{width:28px;height:28px;border-radius:50%;background:#f1f6ee;border:2px solid #73a950}
+.fb-who h3{margin:0 0 4px;font-size:18px;color:#111}.fb-who p{margin:0;font-size:15px}
+.fb-close{background:#f7f5ef;text-align:center;padding:56px 32px;border-top:1px solid #e7e3d8}
+.fb-close h2{font-size:32px;color:#1e2f25}
+@media(max-width:860px){.fb-hero{grid-template-columns:1fr}.fb-hero .txt{padding:40px 22px}.fb-hero h1{font-size:34px}.book{width:200px;height:260px}.fb-who{grid-template-columns:1fr}.fb-who img{max-width:200px}}
+
+/* ============ D. Episode: PWP, black and white, media-forward ============ */
+.t-ep .lp{background:#0d0d0d;border:0}
+.ep-stage{background:#0d0d0d;padding:28px 32px 48px;text-align:center}
+.ep-stage .vid{max-width:960px;margin:0 auto;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.ep-stage .eyebrow{color:#9a9a9a;margin-top:34px}
+.ep-stage h1{color:#fff;font-size:50px;line-height:1.1;max-width:900px;margin:10px auto 14px}
+.ep-stage .lede{color:#bdbdbd;font-size:18px;max-width:680px;margin:0 auto}
+.ep-stage .hl{color:#97c74d}
+.ep-quote{background:#fff;padding:72px 32px;text-align:center}
+.ep-quote q{display:block;font:600 34px/1.3 Montserrat,sans-serif;color:#0d0d0d;max-width:900px;margin:0 auto;quotes:"\201C" "\201D"}
+.ep-quote q::before{content:open-quote;color:#58813d}.ep-quote q::after{content:close-quote;color:#58813d}
+.ep-quote .by{font:600 12px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6e7a87;margin-top:18px}
+.ep-tk{background:#f5f5f5;padding:56px 32px}
+.ep-tk h2{font-size:30px;color:#0d0d0d}
+.ep-tk ol{list-style:none;padding:0;margin:20px 0 0;counter-reset:k}
+.ep-tk li{counter-increment:k;display:grid;grid-template-columns:72px 1fr;gap:18px;padding:20px 0;border-top:1px solid #dcdcdc}
+.ep-tk li::before{content:"0" counter(k);font:700 40px/1 Montserrat,sans-serif;color:#0d0d0d}
+.ep-tk b{display:block;font:600 20px Montserrat,sans-serif;color:#0d0d0d;margin-bottom:4px}
+.ep-next{background:#0d0d0d;color:#cfcfcf;padding:56px 32px;display:grid;grid-template-columns:220px 1fr;gap:36px;align-items:center}
+.ep-next img{width:100%;border-radius:10px;display:block}
+.ep-next h2{color:#fff;font-size:30px;margin:6px 0 8px}.ep-next .eyebrow{color:#97c74d}
+.ep-next a:not(.cta){color:#fff}
+.ep-next .cta{background:#58813d}
+.t-ep .lp-foot{background:#0d0d0d;color:#8d8d8d;border-top:1px solid #222}
+.t-ep .lp-foot img{filter:invert(1);opacity:.7}
+@media(max-width:760px){.ep-stage{padding:16px 14px 36px}.ep-stage h1{font-size:30px}.ep-quote{padding:48px 22px}.ep-quote q{font-size:24px}.ep-tk{padding:40px 22px}.ep-tk li{grid-template-columns:52px 1fr}.ep-tk li::before{font-size:30px}.ep-next{grid-template-columns:1fr;padding:40px 22px}.ep-next img{max-width:160px}}
+
+/* ============ E. Cash flow check: tool-first ============ */
+.cf-wrap{display:grid;grid-template-columns:380px 1fr;gap:0;align-items:stretch}
+.cf-side{background:#f1f6ee;padding:48px 32px;border-right:1px solid #dee9c7}
+.cf-side .inner{position:sticky;top:20px}
+.cf-side h1{font-size:38px;line-height:1.12;margin:10px 0 14px;color:#0d0d0d}
+.cf-side .lede{font-size:16.5px;margin:0 0 18px}
+.cf-gate{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:22px 0 10px}
+.cf-gate span{font:600 12.5px Montserrat,sans-serif;border-radius:8px;padding:7px 10px;background:#fff;border:1px solid #cfd3da;color:#515867}
+.cf-gate span.on{background:#58813d;border-color:#58813d;color:#fff}
+.cf-gate i{font-style:normal;color:#547b3a;font-weight:700}
+.cf-side .why{font-size:14px}
+.cf-tool{padding:40px 36px}
+.cf-meter{height:8px;border-radius:99px;background:#eceef0;overflow:hidden;margin:8px 0 6px}
+.cf-meter i{display:block;height:100%;width:0;background:#73a950;border-radius:99px;transition:width .2s ease}
+.t-cf .cfq{display:grid;grid-template-columns:44px 1fr;gap:14px;border:0;border-top:1px solid #e2e2e2;border-radius:0;padding:20px 0;margin:0}
+.t-cf .cfq .num2{width:36px;height:36px;border-radius:8px;background:#1e2f25;color:#fff;font:700 14px/36px Montserrat,sans-serif;text-align:center}
+.t-cf .cfq .qn{display:none}
+.t-cf .opts label{border-radius:8px}
+.t-cf .cfres{background:#58813d;color:#eef5ea}
+.t-cf .cfres .cta{background:#fff;color:#1e2f25}
+.cf-band{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #e2e2e2}
+.cf-band>div{padding:40px 32px}
+.cf-band>div+div{background:#1e2f25;color:#cfdcc9}
+.cf-band>div+div h2{color:#fff}.cf-band .cta{background:#fff;color:#1e2f25}
+@media(max-width:900px){.cf-wrap{grid-template-columns:1fr}.cf-side{border-right:0;border-bottom:1px solid #dee9c7;padding:36px 22px}.cf-side h1{font-size:32px}.cf-tool{padding:28px 20px}.cf-band{grid-template-columns:1fr}.cf-band>div{padding:32px 22px}}
+/* cash flow check: single-question tool */
+.t-cf .cf-tool{display:flex;flex-direction:column;justify-content:center}
+.t-cf .cf-step{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.t-cf .cf-step b{font:700 12px/1 Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#547b3a;white-space:nowrap}
+.t-cf .cf-step .cf-meter{flex:1;margin:0}
+.t-cf .cf-q{font-size:34px;line-height:1.2;margin:0 0 10px;color:#0d0d0d}
+.t-cf .cf-ans{display:grid;gap:12px;max-width:520px}
+.t-cf .cf-ans a{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border:2px solid #d9e4d2;border-radius:12px;background:#fff;color:#231f20;text-decoration:none;font:600 18px Montserrat,sans-serif;transition:border-color .15s,background .15s}
+.t-cf .cf-ans a i{font-style:normal;color:#58813d;font-size:20px}
+.t-cf .cf-ans a:hover,.t-cf .cf-ans a:focus{border-color:#58813d;background:#f1f6ee;outline:none}
+.t-cf .cf-note{font-size:14px;color:#5a6270;margin:18px 0 0;max-width:520px}
+.t-cf .cf-gatesec{padding:56px 48px;border-top:1px solid #e6ebe3}.t-cf .cf-gatesec>*{max-width:760px}
+.t-cf .cf-gatesec .cf-gate{margin:14px 0 16px}
+.t-cf .cf-quote{margin:24px 0 0;padding:4px 0 4px 20px;border-left:4px solid #58813d;font:600 20px/1.45 Montserrat,sans-serif;color:#0d0d0d}
+.t-cf .cf-quote span{display:block;margin-top:10px;font:400 14px 'Open Sans',sans-serif;color:#5a6270}
+@media (max-width:760px){.t-cf .cf-q{font-size:26px}.t-cf .cf-gatesec{padding:40px 22px}.t-cf .cf-ans a{font-size:16px;padding:16px 18px}}
+@media (max-width:640px){.t-ya .ya-days .lbl{grid-column:1/-1;text-align:left;padding:6px 0 0}.t-ya .ya-cal .hd{flex-direction:column;gap:4px}}
+@media (max-width:640px){.t-ya .ya-years{font-size:54px;gap:10px}}
