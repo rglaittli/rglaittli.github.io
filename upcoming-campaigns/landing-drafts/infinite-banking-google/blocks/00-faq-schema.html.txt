@@ -1,0 +1,80 @@
+<!-- Paste this into the HubSpot landing page Head HTML (Settings, then Advanced, then Head HTML). Do not put it in a Rich Text module. -->\n<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should I look for in an infinite banking provider?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At Paradigm Life, we start with your cash flow, protection and priorities, then decide if, and how, infinite banking fits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should an infinite banking policy use a generic illustration?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yours should use numbers built around your income and how you actually use capital, not a generic illustration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does infinite banking work with the rest of what I own?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It should be coordinated with investing, business ownership and real estate, not set apart from them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after I start an infinite banking policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many clients first come to us for infinite banking, then stay as we help coordinate cash flow, protection and long-term wealth."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is infinite banking right for everyone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It tends to fit people who can fund a policy consistently over time and want long-term access to their own capital. We will tell you plainly if it is not a fit, or if something else should come first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does infinite banking replace investing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is a steady, contract-based layer that works alongside investing, business ownership and real estate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How soon can I borrow against an infinite banking policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cash value builds over time, so the early years look different from the later ones. Your strategist will show you the numbers for your own situation, not a generic illustration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the trade-offs of infinite banking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Whole life insurance has costs. Policy loans accrue interest and reduce the cash value and death benefit until repaid. That is why we look at your whole picture first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to talk to someone to learn more about infinite banking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. If you would rather read first, start with our Family Bank starter guide."
+      }
+    }
+  ]
+}
+</script>\n
