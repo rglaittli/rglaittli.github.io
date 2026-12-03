@@ -1,0 +1,2 @@
+<!-- Paste into HubSpot Head HTML (Settings, then Advanced, then Head HTML). Also check "Don't allow search engines to index this page" in the same Advanced settings. -->
+<meta name="robots" content="noindex,nofollow">
