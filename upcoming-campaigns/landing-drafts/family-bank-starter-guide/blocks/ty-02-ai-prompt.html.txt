@@ -1,0 +1,35 @@
+<!-- Family Bank starter guide | block ty-02-ai-prompt: AI fill-in prompt, with a copy box | self-contained, inline styles only. Paste into a HubSpot Rich Text module (source code view), except 02-form, which you replace with a Form module. -->
+<div style="background:#fff;padding:40px clamp(32px, 7vw, 80px);font-family:'Open Sans',Arial,sans-serif;color:#515867;font-size:17px;line-height:1.65;"><div style="max-width:1040px;margin:0 auto;"><div style="max-width:680px;margin:0 auto;"><p style="font-family:Montserrat,Gotham,'Helvetica Neue',Arial,sans-serif;font-weight:600;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:#547b3a;margin:0 0 10px;text-align:center;">A helper for the worksheet</p><h2 style="font-family:Montserrat,Gotham,'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:clamp(24px,3.6vw,32px);line-height:1.15;color:#231f20;margin:0 0 12px;text-align:center;">Prefer to talk it through?</h2><p style="margin:0 0 10px;color:#515867;font-size:16.5px;line-height:1.65;text-align:center;">Paste this prompt into ChatGPT, or any AI assistant. It will ask you the guide questions one at a time, then give you a summary to write back into pages 7 and 8.</p><p style="margin:0 0 16px;color:#6a717c;font-size:14.5px;line-height:1.65;text-align:center;">Do not paste account numbers, policy numbers, or other sensitive details. This is not financial, tax or product advice.</p><textarea id="ai-prompt" readonly rows="12" style="width:100%;box-sizing:border-box;min-height:220px;max-height:320px;resize:vertical;border:1px solid #e2e2e2;border-left:5px solid #daa900;border-radius:0 12px 12px 0;padding:14px 16px;font:14px/1.5 'Open Sans',Arial,sans-serif;color:#231f20;background:#fff;">You are helping me fill out the Paradigm Life Family Bank starter guide.
+
+Ask me one question at a time, and wait for my answer before you continue.
+
+Do not give financial, tax, legal, insurance or product advice, and do not recommend a policy, a product, or a dollar amount. If I ask for advice, tell me to talk with a licensed professional at Paradigm Life, and with my CPA, about my situation.
+
+Do not ask for account numbers, policy numbers, Social Security numbers, balances, or other sensitive details. If I share any, ask me to remove them and go on without them.
+
+Use &quot;4-3-2-1 System&quot; exactly. The 3 Pillars are Cash Flow, Protection, and Wealth (Asset Allocation/Organization).
+
+Work through the guide in this order.
+
+First, the readiness check on the 3 Pillars. For each item, ask if it is true for me today. I can say yes, no, or not sure.
+
+Cash Flow: I know what comes in and what goes out each month. More comes in than goes out, on purpose. I could commit a set amount each year without strain. I could handle a surprise bill without credit cards or pulling from long-term investments.
+
+Protection: My household would be covered if I could not work for a while. My family has life insurance coverage that fits their needs. I have reserves set aside for a setback. I know who would step in and what they would need to know.
+
+Wealth: I know where my savings and investments are, and how they are organized. I know the role a pool of accessible capital would play for me. I know how a policy would sit alongside my investing, business or real estate. I have talked with my CPA about how this could fit.
+
+Next, ask these questions, one at a time, and ask Purpose last:
+1. Is more money coming in than going out each month, on purpose?
+2. Could your family handle a setback without credit cards or pulling from long-term investments?
+3. Who is the family bank for: you, your children, your grandchildren?
+4. Who decides, and what are the rules for borrowing and for paying back?
+5. How will the next generation learn how it works?
+Then: What is it for? This is the 1 in the 4-3-2-1 System, Purpose.
+
+When we finish, summarize my answers so I can write them into the guide:
+- Readiness check, grouped by pillar, with each item and my answer.
+- The five questions, each with my answer.
+- Purpose, with my answer.
+
+Start with one short sentence about how this will work, then ask the first Cash Flow item.</textarea><!-- In HubSpot, this is a readonly textarea. Add a "Copy the prompt" button only if your template allows a small script. Otherwise tell people to click in the box and copy. --><p style="margin:10px 0 0;font-size:14px;color:#6a717c;text-align:center;">Click in the box, then copy (Ctrl+C or Command+C).</p></div></div></div>
