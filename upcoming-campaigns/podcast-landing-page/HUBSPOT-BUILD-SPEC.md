@@ -63,3 +63,28 @@ Result: 26 unique outbound links, all return HTTP 200 (see `verify/link-check.tx
 5. **Newsletter signup form.** The old placeholder is gone. Add a HubSpot form under the CTA only if Patrick wants one.
 6. **E.490 title** in the Riverside feed has no "E.490" in the name ("What Warren Buffett Knew About Human Nature"), unlike E.480 to E.489. The page uses "E.490 ..." Rachel may want to make the feed title match.
 7. **Compliance and copy sign-off** (Whitney, Trinity) before publishing, as on the earlier spec.
+
+---
+
+## v2 (Dec 8, 10:30 AM MT): auto-updating episodes + site template
+- **Template:** Paradigm Life website template (site header and footer). Removed our top bar/nav from block 1 and the footer from the last block. Blocks fit the content width. They go in one full-width, 1-column section with a black background.
+- **Episodes:** the HubSpot **RSS listing** module, pointed at the Riverside feed (external), sits between block 07 (heading) and block 08 (all-episodes buttons). Static episode blocks moved to `blocks-fallback/` (A to C).
+- **YouTube:** the 3 hardcoded video cards are replaced with a YouTube playlist player (embed of PL6ZUhtyHuVhFnPyTljFU4SmhOzaZYnqKh). The old cards are kept as `fallback-D`. The channel "uploads" list was not used because it includes #shorts.
+- **No episode numbers** are hardcoded anywhere in the blocks (hero, player note). The JSON-LD no longer lists individual episodes, since they would go stale. It keeps Series, Person, FAQ and Breadcrumb.
+- **head.html** now also carries a `<style>` block for the RSS module (`.hs-rss-*` classes). It drops the `body{background:#000}` rule so the site template isn't affected.
+- **Images:** 4 needed (`og-share`, lockup, hero background, host photo), plus 9 only for the fallback blocks. The shield mark is no longer used.
+
+### RSS module facts (HubSpot docs, checked Dec 8, 2026)
+- Fields: external RSS URL, max posts (default 5), include featured image, show author + attribution text, show summary + summary character limit (default 200) + clickthrough text ("Read more"), show publish date + format (short, medium, long, `MMMM d, yyyy 'at' h:mm a`, `h:mm a 'on' MMMM d, yyyy`) + indicator text ("posted at").
+- **External feeds don't display featured images**, so no episode art (`itunes:image`) in the list.
+- Needs Marketing Hub or Content Hub Professional/Enterprise, and a template with drag-and-drop areas for the module to show up in the page editor.
+- **The Riverside feed has no `<link>` on its episodes** (checked Dec 8). Titles and "Read more" have nowhere real to go, so the clickthrough text is blank, and the CSS disables empty links.
+- **What shows in the list comes straight from Riverside:** the episode title and the first ~200 characters of the show notes. Today that means "What Warren Buffett Knew About Human Nature" (no E.490), "E. 488" (extra space), and E.486's summary starting "Episode: Cash Flow is the Gate ...". Fix those in Riverside if wanted. Copy rules now apply to show-note openings too.
+- **Feed check:** first 200 characters of the 6 newest episodes contain no banned words.
+
+### Auto-updates vs not
+| Auto-updates | Does not |
+|---|---|
+| RSS episode list (6 newest from Riverside, refreshed by HubSpot) | Hero, quotes, "What you will hear", host, FAQ, CTA (evergreen copy) |
+| Spotify player (newest episode first) | FAQ episode recommendations (E.477, E.478, E.475, E.483, E.486, E.481): still valid, but hand-picked |
+| YouTube player, **only when the episode is added to the All Episodes playlist**. As of Dec 8 the playlist is missing E.490, E.488 and E.487 (latest in it is E.489). | |
