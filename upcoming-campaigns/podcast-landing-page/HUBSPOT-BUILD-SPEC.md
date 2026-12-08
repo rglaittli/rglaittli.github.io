@@ -50,6 +50,7 @@ Result: 26 unique outbound links, all return HTTP 200 (see `verify/link-check.tx
   - Quote 4 ("So many plans are really accumulation focused...") dropped. It uses "plans." Six quotes remain.
 - CTA is now **Take the WealthScore™ Quick Start** -> https://live.paradigmlife.net/4BgHc4t. It was the portal WealthScore link.
 - Removed from the page: the internal bar, the draft pill, the HubSpot form placeholder box, the "Draft" footer text, the sticky header pill.
+- **New og-share.png** (1200 x 630). The old one had the tagline printed over the logo and used a default font. The new one has the podcast lockup, ghosted shield, tagline in Montserrat, and a small gold rule. No Paradigm Life name or logo. The old file is kept in `verify/og-share-OLD-overlap.png`.
 - Footer disclosure: "Educational content only. Not tax or investment advice."
 - Added the RSS link, and "listen wherever you love your podcasts" in the hero and above the listen buttons.
 - E.483 is no longer in the episode list. It is still in the Watch on YouTube cards, which were left as they were.
