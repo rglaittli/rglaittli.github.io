@@ -87,4 +87,4 @@ Result: 26 unique outbound links, all return HTTP 200 (see `verify/link-check.tx
 |---|---|
 | RSS episode list (6 newest from Riverside, refreshed by HubSpot) | Hero, quotes, "What you will hear", host, FAQ, CTA (evergreen copy) |
 | Spotify player (newest episode first) | FAQ episode recommendations (E.477, E.478, E.475, E.483, E.486, E.481): still valid, but hand-picked |
-| YouTube player, **only when the episode is added to the All Episodes playlist**. As of Dec 8 the playlist is missing E.490, E.488 and E.487 (latest in it is E.489). | |
+| YouTube player, **only when the episode is added to the All Episodes playlist**. As of Dec 8 the playlist is missing E.490, E.488, E.487, E.486, E.485, E.484 (zzsVsAlrHis) and E.483. E.489 is the newest one in it, followed by E.482. | |
